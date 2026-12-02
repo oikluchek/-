@@ -1,3 +1,5 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
+vless://ceccb672-b030-4935-8ed2-70a03b658e79@node-msk2.111500.xyz:443?encryption=none&type=tcp&security=reality&sni=iv.kommersant.ru&pbk=UsIT-zjeviusx9Av1bItm6yZiZCW56J1P1zvoQAOpU0&sid=0123456789abcdef&fp=firefox#🇪🇺 Anycast | SNI iv.kommersant.ru | 🔥 cvedcVPN sub
+vless://4038ed2c-42c5-48d4-99b4-deee05545366@dfsfsd44.whitenw.net:32944?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=passport.yandex.ru&pbk=Te3ZcFFTilb6_j4hdotSvXaRYBzGuNiRxuBh8n1NezU&sid=91d2d3db690f4b59&fp=firefox#🇪🇺 Anycast | SNI passport.yandex.ru | 🔥 cvedcVPN sub
