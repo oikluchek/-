@@ -1,9 +1,5 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@yuiof-d.whitenw.net:12598?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=PAP10NLpy_4J_vf1CEtDuLJtce3pLSNhHLbuuAUXqBU&security=reality&sid=a1b2c3d4&sni=passport.yandex.ru&type=tcp&fp=edge#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@yuiof-d.whitenw.net:12598?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=PAP10NLpy_4J_vf1CEtDuLJtce3pLSNhHLbuuAUXqBU&security=reality&sid=a1b2c3d4&sni=passport.yandex.ru&type=tcp&fp=ios#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@yuiof-d.whitenw.net:12598?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=PAP10NLpy_4J_vf1CEtDuLJtce3pLSNhHLbuuAUXqBU&security=reality&sid=a1b2c3d4&sni=passport.yandex.ru&type=tcp&fp=random#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
 vless://554c6aaa-2265-4fe4-be51-f2d3b32b4250@direct.newsportal.click:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=max.ru&pbk=eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI&sid=10e8df4315515493&fp=chrome#🇩🇪 Германия | SNI max.ru | 🔥 cvedcVPN sub
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@yuiof-d.whitenw.net:12598?flow=xtls-rprx-vision&encryption=none&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=PAP10NLpy_4J_vf1CEtDuLJtce3pLSNhHLbuuAUXqBU&sid=a1b2c3d4&type=tcp&headerType=none#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@yuiof-d.whitenw.net:12598?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=PAP10NLpy_4J_vf1CEtDuLJtce3pLSNhHLbuuAUXqBU&security=reality&sid=a1b2c3d4&sni=passport.yandex.ru&type=tcp&fp=safari#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
+vless://554c6aaa-2265-4fe4-be51-f2d3b32b4250@direct.newsportal.click:8443?type=tcp&security=reality&sni=max.ru&flow=xtls-rprx-vision&pbk=eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI&sid=10e8df4315515493#🇩🇪 Германия | SNI max.ru | 🔥 cvedcVPN sub
