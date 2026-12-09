@@ -1,8 +1,5 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
-vless://490a0a86-65d5-49ce-9770-6badbcd0efa2@ss.bb.dopus.club:443?encryption=none&mode=gun&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&serviceName=vless-grpc-reality&sni=id.vk.com&type=grpc&fp=chrome#🇫🇮 Финляндия | SNI id.vk.com | 🔥 cvedcVPN sub
-vless://490a0a86-65d5-49ce-9770-6badbcd0efa2@ss.bb.dopus.club:443?encryption=none&mode=gun&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&serviceName=vless-grpc-reality&sni=id.vk.com&type=grpc&fp=edge#🇫🇮 Финляндия | SNI id.vk.com | 🔥 cvedcVPN sub
-vless://490a0a86-65d5-49ce-9770-6badbcd0efa2@ss.bb.dopus.club:443?encryption=none&mode=gun&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&serviceName=vless-grpc-reality&sni=id.vk.com&type=grpc&fp=firefox#🇫🇮 Финляндия | SNI id.vk.com | 🔥 cvedcVPN sub
-vless://490a0a86-65d5-49ce-9770-6badbcd0efa2@ss.bb.dopus.club:443?encryption=none&mode=gun&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&serviceName=vless-grpc-reality&sni=id.vk.com&type=grpc&fp=ios#🇫🇮 Финляндия | SNI id.vk.com | 🔥 cvedcVPN sub
-vless://490a0a86-65d5-49ce-9770-6badbcd0efa2@ss.bb.dopus.club:443?encryption=none&mode=gun&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&serviceName=vless-grpc-reality&sni=id.vk.com&type=grpc&fp=qq#🇫🇮 Финляндия | SNI id.vk.com | 🔥 cvedcVPN sub
+vless://ae9dc139-1208-4c31-a029-855f4c0ed296@o1gl-ru.russai.studio:8443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=oLtJwwmYeeaUrjsehicWWPBs9Be9WLAVicIP7E8tllY&security=reality&sid=573472fc0ea59a96&sni=eda.yandex.ru&spx=%2F&type=tcp&fp=ios#🇹🇷 Турция | SNI eda.yandex.ru | 🔥 cvedcVPN sub
+vless://ae9dc139-1208-4c31-a029-855f4c0ed296@o1gl-ru.russai.studio:8443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=oLtJwwmYeeaUrjsehicWWPBs9Be9WLAVicIP7E8tllY&security=reality&sid=573472fc0ea59a96&sni=eda.yandex.ru&spx=%2F&type=tcp&fp=edge#🇹🇷 Турция | SNI eda.yandex.ru | 🔥 cvedcVPN sub
