@@ -1,6 +1,4 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
-vless://730f321c-f68f-493a-bbf9-93e0debc36b1@yuiof-d.whitenw.net:12598?security=reality&encryption=none&pbk=PAP10NLpy_4J_vf1CEtDuLJtce3pLSNhHLbuuAUXqBU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=a1b2c3d4&fp=edge#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://730f321c-f68f-493a-bbf9-93e0debc36b1@yuiof-d.whitenw.net:12598?security=reality&encryption=none&pbk=PAP10NLpy_4J_vf1CEtDuLJtce3pLSNhHLbuuAUXqBU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=a1b2c3d4&fp=firefox#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://730f321c-f68f-493a-bbf9-93e0debc36b1@yuiof-d.whitenw.net:12598?security=reality&encryption=none&pbk=PAP10NLpy_4J_vf1CEtDuLJtce3pLSNhHLbuuAUXqBU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=a1b2c3d4&fp=qq#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
+vless://3005546c-7126-45c5-8b35-5647847178e3@cdn5865.whitenw.net:9443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=passport.yandex.ru&pbk=FF-mo43uZArQd7CodD1as9_KmFz64duQasfvwA2MxDo&sid=a5a6ea28124062b5&fp=chrome#🇩🇪 Германия | SNI passport.yandex.ru | 🔥 cvedcVPN sub
