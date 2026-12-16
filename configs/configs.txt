@@ -1,3 +1,4 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
+vless://946697cf-a179-40f3-aece-dacfbdb547ec@pl.voskvpn.ru:443?encryption=none&type=grpc&security=reality&sni=max.ru&pbk=ObXkNEWyQSgppiNVxCKrFV6_8o08BdhA0j5lZZ2jAC4&sid=e586ab4cb26fd3ab&fp=chrome&serviceName=vosk-grpc#🇺🇸 США | SNI max.ru | 🔥 cvedcVPN sub
