@@ -1,7 +1,3 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
-vless://ea6efc82-613f-4ca2-aa7e-80cd5b6c69e2@de.voskvpn.ru:443?encryption=none&type=grpc&security=reality&sni=max.ru&pbk=ObXkNEWyQSgppiNVxCKrFV6_8o08BdhA0j5lZZ2jAC4&sid=e586ab4cb26fd3ab&fp=chrome&serviceName=vosk-grpc#🇺🇸 США | SNI max.ru | 🔥 cvedcVPN sub
-vless://946697cf-a179-40f3-aece-dacfbdb547ec@pl.voskvpn.ru:443?encryption=none&type=grpc&security=reality&sni=max.ru&pbk=ObXkNEWyQSgppiNVxCKrFV6_8o08BdhA0j5lZZ2jAC4&sid=e586ab4cb26fd3ab&fp=chrome&serviceName=vosk-grpc#🇺🇸 США | SNI max.ru | 🔥 cvedcVPN sub
-vless://04d4feb6-f10f-4994-90fc-1984c504ba5e@cdn370.whitenetwork.cloud:10667?flow=xtls-rprx-vision&type=raw&security=reality&sni=passport.yandex.ru&pbk=FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc&sid=d94d3f6d21961589&fp=firefox#🇩🇪 Германия | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://04d4feb6-f10f-4994-90fc-1984c504ba5e@cdn370.whitenetwork.cloud:10667?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=passport.yandex.ru&pbk=FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc&sid=d94d3f6d21961589&fp=firefox#🇪🇺 Anycast | SNI passport.yandex.ru | 🔥 cvedcVPN sub
