@@ -1,3 +1,7 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
+vless://69776f37-933a-40ab-b77b-cf13dd46f6d2@service.13sub.top:2053?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.ozon.ru&pbk=Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ&sid=a552d938ab06951e&fp=chrome#🇫🇮 Финляндия | SNI www.ozon.ru | 🔥 cvedcVPN sub
+vless://69776f37-933a-40ab-b77b-cf13dd46f6d2@service.13sub.top:2053?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.ozon.ru&pbk=Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ&sid=a552d938ab06951e&fp=firefox#🇫🇮 Финляндия | SNI www.ozon.ru | 🔥 cvedcVPN sub
+vless://69776f37-933a-40ab-b77b-cf13dd46f6d2@service.13sub.top:2053?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.ozon.ru&pbk=Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ&sid=a552d938ab06951e&fp=qq#🇫🇮 Финляндия | SNI www.ozon.ru | 🔥 cvedcVPN sub
+vless://69776f37-933a-40ab-b77b-cf13dd46f6d2@service.13sub.top:2053?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.ozon.ru&pbk=Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ&sid=a552d938ab06951e&fp=safari#🇫🇮 Финляндия | SNI www.ozon.ru | 🔥 cvedcVPN sub
