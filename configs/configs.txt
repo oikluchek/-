@@ -1,4 +1,7 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
-vless://eef43495-8a07-ea60-a1d1-af82ab54bcdd@wifi-se.pinkworld.online:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=eh.vk.com&pbk=8MsnbzzhOSrPRzuOZ93WoH9dpTMaMu0g5MC99eaGLTA&sid=f9577fd72143e7db&fp=chrome#🇷🇺 Россия | SNI eh.vk.com | 🔥 cvedcVPN sub
+vless://0035a64d-1faf-4b8b-bf0e-34f4b24a0d97@cdn45354.birtix-vids.net:24798?type=tcp&security=reality&sni=passport.yandex.ru&pbk=SsPslLCfw2CGDmCs17gTLRSUOsOfv0KgnuLnkyTqCzA&sid=62002c0a685ac208&spx=%2F&fp=firefox&flow=xtls-rprx-vision#🇪🇺 Anycast | SNI passport.yandex.ru | 🔥 cvedcVPN sub
+vless://0035a64d-1faf-4b8b-bf0e-34f4b24a0d97@dfsfsd44.whitenw.net:32944?type=tcp&security=reality&sni=passport.yandex.ru&pbk=Te3ZcFFTilb6_j4hdotSvXaRYBzGuNiRxuBh8n1NezU&sid=91d2d3db690f4b59&fp=firefox&flow=xtls-rprx-vision#🇪🇺 Anycast | SNI passport.yandex.ru | 🔥 cvedcVPN sub
+vless://0035a64d-1faf-4b8b-bf0e-34f4b24a0d97@cloud-nine.whitenw.net:10452?type=tcp&security=reality&sni=passport.yandex.ru&pbk=L1Ug_ELbeZ_5q9QRzO5Lg_ZMkus9n72aiUfvFirN9Vo&sid=c8a79c7b64adca2a&spx=%2F&fp=firefox&flow=xtls-rprx-vision#🇪🇺 Anycast | SNI passport.yandex.ru | 🔥 cvedcVPN sub
+vless://0035a64d-1faf-4b8b-bf0e-34f4b24a0d97@cdn405.whitenetwork.cloud:9443?type=tcp&security=reality&sni=passport.yandex.ru&pbk=Te3ZcFFTilb6_j4hdotSvXaRYBzGuNiRxuBh8n1NezU&sid=91d2d3db690f4b59&fp=firefox&flow=xtls-rprx-vision#🇪🇺 Anycast | SNI passport.yandex.ru | 🔥 cvedcVPN sub
