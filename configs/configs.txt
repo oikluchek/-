@@ -1,8 +1,5 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
-vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-11-1g.xrent.cloud:10451?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=android#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-11-1g.xrent.cloud:10451?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=chrome#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-11-1g.xrent.cloud:10451?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=firefox#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-11-1g.xrent.cloud:10451?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=ios#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://9b077695-3ec4-49a7-ab64-9c4aa00f988e@sub-edge-11-1g.xrent.cloud:10451?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&pbk=7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk&sid=5d83969d9d73dcbe&fp=qq#🇳🇱 Нидерланды | SNI passport.yandex.ru | 🔥 cvedcVPN sub
+vless://77e0b548-fa88-44b1-8249-23bb13c08672@node-msk1.111500.xyz:443?security=reality&encryption=none&sni=iv.kommersant.ru&fp=firefox&pbk=UsIT-zjeviusx9Av1bItm6yZiZCW56J1P1zvoQAOpU0&sid=0123456789abcdef#🇪🇺 Anycast | SNI iv.kommersant.ru | 🔥 cvedcVPN sub
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn34244.whitenw.net:7443?type=raw&security=reality&sni=passport.yandex.ru&fp=firefox&flow=xtls-rprx-vision&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&sid=190c27ae5f2e4d2c#🇫🇷 Франция | SNI passport.yandex.ru | 🔥 cvedcVPN sub
