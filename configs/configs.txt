@@ -1,5 +1,3 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
-vless://292077a3-f8a1-4b85-97e2-1bb3fd615523@cdn522.whitenetwork.cloud:45111?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=passport.yandex.ru&pbk=ovdUoYz5ZJvkNoT9Juwcn4bzZf_0YqXvjo4JqNeVQXo&sid=45851241&fp=firefox#🇦🇹 Австрия | SNI passport.yandex.ru | 🔥 cvedcVPN sub
-vless://292077a3-f8a1-4b85-97e2-1bb3fd615523@cdn492.whitenetwork.cloud:18982?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=passport.yandex.ru&pbk=hUGpF5vBv64xwO9YcAl86yvbP-eo6gn24RH9T4W3sDs&sid=a63a46ce&fp=firefox#🇪🇺 Anycast | SNI passport.yandex.ru | 🔥 cvedcVPN sub
