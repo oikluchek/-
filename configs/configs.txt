@@ -1,3 +1,9 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
+vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@ns.u1.1tut1.click:443?type=grpc&security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&spx=%2F&serviceName=vless-grpc-reality&mode=gun&fp=ios#🇳🇴 Норвегия | SNI id.vk.com | 🔥 cvedcVPN sub
+vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@pl.u1.1tut1.click:443?type=grpc&security=reality&encryption=none&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&spx=%2F&serviceName=vless-grpc-reality&mode=gun&fp=safari#🇧🇷 Бразилия | SNI id.vk.com | 🔥 cvedcVPN sub
+vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@ss.u1.1tut1.click:443?type=grpc&security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&spx=%2F&serviceName=vless-grpc-reality&mode=gun&fp=edge#🇫🇮 Финляндия | SNI id.vk.com | 🔥 cvedcVPN sub
+vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@bs.u1.1tut1.click:443?type=grpc&security=reality&encryption=none&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&serviceName=vless-grpc-reality&mode=gun&fp=edge#🇫🇮 Финляндия | SNI id.vk.com | 🔥 cvedcVPN sub
+vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@pl.u1.1tut1.click:443?type=grpc&security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&spx=%2F&serviceName=vless-grpc-reality&mode=gun&fp=safari#🇵🇱 Польша | SNI id.vk.com | 🔥 cvedcVPN sub
+vless://7fe96d39-d98a-4bd1-9e40-8b37b721e09f@ns.u1.1tut1.click:443?type=grpc&security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&spx=%2F&serviceName=vless-grpc-reality&mode=gun&fp=chrome#🇩🇪 Германия | SNI id.vk.com | 🔥 cvedcVPN sub
