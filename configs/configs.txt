@@ -1,3 +1,4 @@
 #profile-title: 🔥 cvedcVPN sub 🔥
 #profile-update-interval: 5
 #announce: парсер работает ⚡
+vless://cd8b6707-9cd9-49e6-8091-281288e3555a@teleh.private-networks-zk.com:443?encryption=none&type=grpc&security=reality&sni=www.ozon.ru&pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw&sid=50&fp=qq&serviceName=ads.x5.ru#🇩🇪 Германия | SNI www.ozon.ru | 🔥 cvedcVPN sub
